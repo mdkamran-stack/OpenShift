@@ -15,9 +15,11 @@
 
 # Step-by-Step Note: Add a New htpasswd User in OpenShift
 
-# step1 Switch to Superuser Session
-# Export Current htpasswd Entries from the Secret
-# Add the New User with htpasswd
-# Update the OpenShift Secret
-# Reload OAuth Pods (If Needed)
+## step1 Switch to Superuser Session
+## Export Current htpasswd Entries from the Secret
+## Add the New User with htpasswd
+## Update the OpenShift Secret
+## Reload OAuth Pods (If Needed)
+
+# Custom Role Session2 
 
