@@ -8,7 +8,7 @@
 **we have 3 channel 1> Stable 2> fats 3> candidate channel**
 # in EUS Extended update support having 18 months supports for a version 
 
-# candidates: development machine 
+**candidates: development machine** 
 
 **Fast : probaly use for Testing**
 
