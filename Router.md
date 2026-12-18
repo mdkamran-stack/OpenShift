@@ -8,3 +8,13 @@
 ***FLOW>> Client -- WorkerNodeIP:PortNumber-- ServiceIP --podIP***   
 **Clinet --DNS--External LB --(Router1 Router2) -- Service**  
 
+# FLOW 
+
+***oc create deploy test --image=image name***     
+***oc get pod***   
+***oc expose deploy test --port=8080***   
+***oc get service***  
+***oc expose service service name***
+***oc get route***   
+
+
