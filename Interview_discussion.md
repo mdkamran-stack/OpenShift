@@ -13,11 +13,11 @@ Disaster Recovery: Helps recover applications when a cluster fails.
 
 Scheduled Backups: Supports automated backups at regular intervals.
 
-## How do you secure openshift cluster 
+## How do you secure openshift cluster   
 
-**1 RABC authentication & autherization**
-**2 Network policy NetworkPolicy controls communication between pods and namespaces.**
-**3 secure a pod using SCC**
-**4 Container image security, Never deploy untrusted or vulnerable container images.**
-**5 Secrets management Hashicorp vault**
+**1 RABC authentication & autherization**  
+**2 Network policy NetworkPolicy controls communication between pods and namespaces.**  
+**3 secure a pod using SCC**  
+**4 Container image security, Never deploy untrusted or vulnerable container images.**  
+**5 Secrets management Hashicorp vault**   
 
