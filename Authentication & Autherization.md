@@ -23,3 +23,15 @@
 
 # Custom Role Session2 
 
+# Role Access session: RBAC determines whether user can perform certian action within the cluster or project
+
+## Rule > Allowed actions for object or groups of object.
+
+## ROle > Set of rules: users & groups can be associated with multiple roles.
+
+## Rolebinding >> Assignment of users or groups of a role.  
+
+***Cluster RBAC Roles & binding that apply across all projects.***
+***Local RBAC Roles & binding that are scoped to a given projcet .local role binding can referenced both cluster & local roles.***
+
+
